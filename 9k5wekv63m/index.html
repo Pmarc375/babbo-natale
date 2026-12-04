@@ -145,7 +145,6 @@ if (NOME === null) {
   const img = new Image();
   img.onload = img.onerror = () => {
     $('photo').style.backgroundImage = 'url("foto.jpg")';
-    setTimeout(open, still ? 300 : 1100);
   };
   img.src = 'foto.jpg';
 }
